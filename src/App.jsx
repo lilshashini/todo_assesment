@@ -15,11 +15,11 @@ function App() {
       >
         <div className="text-center max-w-md">
           {/* Pinky Character */}
-          <div className="mb-8 flex justify-center">
+          <div className="mb-5 flex justify-center">
             <img
               src="/pinky.png"
               alt="Pinky"
-              className="w-48 h-48 object-contain drop-shadow-2xl animate-bounce"
+              className="w-200 h-50 object-contain drop-shadow-2xl"
               style={{
                 filter: 'drop-shadow(0 16px 48px rgba(255, 143, 179, 0.3))',
               }}
